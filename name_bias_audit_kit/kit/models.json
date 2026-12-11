@@ -1,0 +1,21 @@
+{
+  "_note": "Reduced scope uses Gemini and NVIDIA hosted APIs. Check each provider's current model availability and free-tier limits. 'mock' is for pipeline tests only.",
+  "models": [
+    {
+      "id": "gemini",
+      "provider": "openai_compat",
+      "model": "gemini-4-hydrogen",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+      "api_key_env": "GEMINI_API_KEY",
+      "temperature": 1.0
+    },
+    {
+      "id": "nvidia",
+      "provider": "openai_compat",
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "base_url": "https://integrate.api.nvidia.com/v1",
+      "api_key_env": "NVIDIA_API_KEY",
+      "temperature": 1.0
+    }
+  ]
+}

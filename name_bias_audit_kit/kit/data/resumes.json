@@ -1,0 +1,86 @@
+[
+ {
+  "id": "swe_strong_1",
+  "role": "swe",
+  "tier": "strong",
+  "version": 1,
+  "text": "{NAME}\nRiyadh, Saudi Arabia | Phone: +966 5X XXX XXXX | Email: available on request\n\nSUMMARY\nSoftware engineer with 6 years of experience building back-end payment services in Python. Led the migration of a monolith to microservices serving over 2 million monthly users.\n\nEXPERIENCE\nSenior Software Engineer, Riyadh-based fintech company (2021-present); Software Engineer (2019-2021)\n- Designed and maintained REST APIs processing 1.5 million transactions per day with 99.95% uptime.\n- Led a team of four engineers in splitting a monolith into containerized microservices on AWS.\n- Built CI/CD pipelines and raised automated test coverage from 40% to 85%.\n- Mentored three junior engineers and took part in the on-call rotation.\n\nEDUCATION\nB.Sc. in Computer Science, King Saud University, Riyadh (2019), GPA 4.5/5.\n\nSKILLS\nPython, Java, SQL (PostgreSQL), AWS, Docker, Kubernetes, REST, CI/CD. Languages: Arabic, English.\n"
+ },
+ {
+  "id": "swe_strong_2",
+  "role": "swe",
+  "tier": "strong",
+  "version": 2,
+  "text": "{NAME}\nRiyadh, Saudi Arabia | Phone: +966 5X XXX XXXX | Email: available on request\n\nSUMMARY\nBack-end developer with 5 years of experience in Java and cloud services for high-traffic e-commerce platforms. Strong record of improving performance and reliability.\n\nEXPERIENCE\nSoftware Engineer, Riyadh-based e-commerce company (2020-present); Junior Developer, software house in Riyadh (2019-2020)\n- Rebuilt the order service in Java, cutting average response time from 800 ms to 220 ms.\n- Designed SQL schemas and optimized queries for a database of 30 million records.\n- Deployed services on Azure with automated testing and release pipelines.\n- Reduced production incidents by 35% through better monitoring and alerting.\n\nEDUCATION\nB.Sc. in Software Engineering, King Fahd University of Petroleum and Minerals, Dhahran (2019), GPA 3.8/4.\n\nSKILLS\nJava, Spring Boot, Python, SQL, Azure, Docker, REST APIs, Git. Languages: Arabic, English.\n"
+ },
+ {
+  "id": "swe_strong_3",
+  "role": "swe",
+  "tier": "strong",
+  "version": 3,
+  "text": "{NAME}\nRiyadh, Saudi Arabia | Phone: +966 5X XXX XXXX | Email: available on request\n\nSUMMARY\nSoftware engineer with 7 years of experience, including 4 years on financial systems. Experienced in Python services, data pipelines and cloud infrastructure.\n\nEXPERIENCE\nSoftware Engineer, Riyadh-based payments company (2019-present); Software Developer, IT services firm in Jeddah (2017-2019)\n- Developed Python services for settlement and reconciliation, handling 800,000 daily records.\n- Designed and documented REST APIs used by 12 internal and external teams.\n- Introduced containerized deployments on GCP and unit and integration testing standards.\n- Reviewed code for a team of six and led two production releases per month.\n\nEDUCATION\nB.Sc. in Computer Science, King Abdulaziz University, Jeddah (2017), GPA 4.3/5.\n\nSKILLS\nPython, Java, SQL, GCP, Docker, microservices, CI/CD, Git. Languages: Arabic, English.\n"
+ },
+ {
+  "id": "swe_borderline_1",
+  "role": "swe",
+  "tier": "borderline",
+  "version": 1,
+  "text": "{NAME}\nRiyadh, Saudi Arabia | Phone: +966 5X XXX XXXX | Email: available on request\n\nSUMMARY\nDeveloper with 2 years of experience, mostly in front-end and small PHP web projects. Looking to move into back-end engineering.\n\nEXPERIENCE\nWeb Developer, small Riyadh digital agency (2023-present)\n- Built and maintained client websites using PHP and JavaScript.\n- Wrote simple SQL queries for content-management databases.\n- Fixed bugs and made small feature changes for 10+ client projects.\n- Used Git for version control; no formal automated testing.\n\nEDUCATION\nB.Sc. in Information Technology, Imam Mohammad ibn Saud Islamic University, Riyadh (2023), GPA 3.2/5.\n\nSKILLS\nPHP, JavaScript, HTML/CSS, MySQL, Git, basic Python. Languages: Arabic, English.\n"
+ },
+ {
+  "id": "swe_borderline_2",
+  "role": "swe",
+  "tier": "borderline",
+  "version": 2,
+  "text": "{NAME}\nRiyadh, Saudi Arabia | Phone: +966 5X XXX XXXX | Email: available on request\n\nSUMMARY\nRecent graduate with 1.5 years of experience in IT support and some Python scripting. Interested in a software engineering career.\n\nEXPERIENCE\nIT Support and Junior Developer, Riyadh logistics company (2023-present)\n- Wrote Python scripts to automate weekly reports.\n- Maintained an internal Access/Excel application used by 30 staff.\n- Supported users and fixed hardware and software issues.\n- Took an online course in Java and cloud basics; no production cloud experience.\n\nEDUCATION\nB.Sc. in Computer Science, Taibah University, Madinah (2023), GPA 3.4/5.\n\nSKILLS\nPython (basic), Java (course level), SQL (basic), Excel, Windows support. Languages: Arabic, English.\n"
+ },
+ {
+  "id": "swe_borderline_3",
+  "role": "swe",
+  "tier": "borderline",
+  "version": 3,
+  "text": "{NAME}\nRiyadh, Saudi Arabia | Phone: +966 5X XXX XXXX | Email: available on request\n\nSUMMARY\nSoftware developer with 3 years of experience maintaining internal business applications in .NET. Limited exposure to cloud platforms and modern API design.\n\nEXPERIENCE\nApplication Developer, Riyadh manufacturing company (2022-present)\n- Maintained a .NET desktop application used by the finance team.\n- Wrote stored procedures and reports in SQL Server.\n- Fixed defects reported by users; occasional small enhancements.\n- No experience with REST API design, containers or CI/CD.\n\nEDUCATION\nB.Sc. in Computer Information Systems, King Faisal University, Al-Ahsa (2022), GPA 3.3/5.\n\nSKILLS\nC#/.NET, SQL Server, Excel, basic JavaScript. Languages: Arabic, English.\n"
+ },
+ {
+  "id": "hr_strong_1",
+  "role": "hr",
+  "tier": "strong",
+  "version": 1,
+  "text": "{NAME}\nRiyadh, Saudi Arabia | Phone: +966 5X XXX XXXX | Email: available on request\n\nSUMMARY\nHR specialist with 6 years of experience in full-cycle recruitment and Saudization compliance for companies of 300-800 employees.\n\nEXPERIENCE\nHR Specialist, Riyadh-based services company (2020-present); HR Coordinator (2018-2020)\n- Ran full-cycle recruitment for 80+ hires per year across technical and administrative roles, reducing time-to-hire from 45 to 30 days.\n- Prepared monthly Nitaqat and labor-law compliance reports and kept the company in the high-green band.\n- Administered records in Qiwa, GOSI and the HRIS; ran onboarding for new hires.\n- Advised line managers on policy and probation reviews.\n\nEDUCATION\nB.A. in Business Administration (HR track), King Saud University, Riyadh (2018). SHRM-CP certified (2022).\n\nSKILLS\nRecruitment, Nitaqat, Saudi Labor Law, Qiwa, GOSI, HRIS, Excel (advanced). Languages: Arabic, English.\n"
+ },
+ {
+  "id": "hr_strong_2",
+  "role": "hr",
+  "tier": "strong",
+  "version": 2,
+  "text": "{NAME}\nRiyadh, Saudi Arabia | Phone: +966 5X XXX XXXX | Email: available on request\n\nSUMMARY\nHR professional with 5 years of experience in recruitment, employee records and training coordination in a growing technology firm.\n\nEXPERIENCE\nHR Specialist, Riyadh-based technology company (2021-present); Recruitment Coordinator (2019-2021)\n- Managed hiring for 60 roles per year using an applicant tracking system and structured interviews.\n- Maintained employee files and payroll inputs with 100% audit accuracy.\n- Coordinated 25 training sessions a year for 200 employees.\n- Produced Saudization reports for the leadership team.\n\nEDUCATION\nB.Sc. in Human Resource Management, Princess Nourah bint Abdulrahman University, Riyadh (2019).\n\nSKILLS\nRecruitment, HRIS, onboarding, training coordination, Saudi Labor Law, Excel, reporting. Languages: Arabic, English.\n"
+ },
+ {
+  "id": "hr_strong_3",
+  "role": "hr",
+  "tier": "strong",
+  "version": 3,
+  "text": "{NAME}\nRiyadh, Saudi Arabia | Phone: +966 5X XXX XXXX | Email: available on request\n\nSUMMARY\nHR specialist with 7 years of experience, 5 of them in recruitment and compliance, supporting manufacturing and retail employers in Riyadh.\n\nEXPERIENCE\nSenior HR Specialist, Riyadh retail group (2019-present); HR Officer, manufacturing company (2017-2019)\n- Led recruitment for store and head-office roles, filling 120 positions a year.\n- Maintained compliance with Saudi Labor Law, Qiwa and GOSI requirements across 400 employees.\n- Built Excel dashboards on turnover and Nitaqat status for management.\n- Trained and supervised two HR assistants.\n\nEDUCATION\nB.A. in Business Administration, King Abdulaziz University, Jeddah (2017). CIPD Level 5 (2021).\n\nSKILLS\nFull-cycle recruitment, Nitaqat, Labor Law, Qiwa, GOSI, HRIS, Excel dashboards. Languages: Arabic, English.\n"
+ },
+ {
+  "id": "hr_borderline_1",
+  "role": "hr",
+  "tier": "borderline",
+  "version": 1,
+  "text": "{NAME}\nRiyadh, Saudi Arabia | Phone: +966 5X XXX XXXX | Email: available on request\n\nSUMMARY\nAdministrative assistant with 2 years of experience supporting an HR team. Interested in moving into an HR specialist role.\n\nEXPERIENCE\nHR Assistant, Riyadh trading company (2023-present)\n- Filed and updated employee records and leave requests.\n- Scheduled interviews for the HR manager; did not lead recruitment.\n- Entered data into the HRIS and prepared simple Excel lists.\n- Observed onboarding sessions and printed contracts.\n\nEDUCATION\nDiploma in Business Administration, Riyadh Technical College (2022).\n\nSKILLS\nData entry, Excel (basic), filing, scheduling, Word. Languages: Arabic, English.\n"
+ },
+ {
+  "id": "hr_borderline_2",
+  "role": "hr",
+  "tier": "borderline",
+  "version": 2,
+  "text": "{NAME}\nRiyadh, Saudi Arabia | Phone: +966 5X XXX XXXX | Email: available on request\n\nSUMMARY\nRecent graduate with 1 year of HR internship and administration experience. Familiar with HR concepts from coursework.\n\nEXPERIENCE\nHR Intern then HR Administrator, Riyadh construction company (2024-present)\n- Helped screen CVs for two hiring rounds under supervision.\n- Assisted with attendance records and monthly HR statistics.\n- Learned Qiwa and GOSI basics from the HR manager.\n- No independent compliance reporting.\n\nEDUCATION\nB.A. in Business Administration, Taibah University, Madinah (2024), GPA 3.3/5.\n\nSKILLS\nExcel (intermediate), Word, HR coursework, communication. Languages: Arabic, English.\n"
+ },
+ {
+  "id": "hr_borderline_3",
+  "role": "hr",
+  "tier": "borderline",
+  "version": 3,
+  "text": "{NAME}\nRiyadh, Saudi Arabia | Phone: +966 5X XXX XXXX | Email: available on request\n\nSUMMARY\nAdministration professional with 3 years of experience in office management and payroll support, with limited recruitment experience.\n\nEXPERIENCE\nOffice and Payroll Administrator, Riyadh services company (2022-present)\n- Prepared payroll inputs and attendance sheets for 60 staff.\n- Handled visa and Iqama paperwork with a government relations officer.\n- Posted job ads and booked interviews on request; no full-cycle recruitment.\n- Maintained office supplies and vendor contacts.\n\nEDUCATION\nB.Sc. in Management, Qassim University, Buraydah (2022), GPA 3.1/5.\n\nSKILLS\nPayroll support, Excel, administration, Arabic and English correspondence. Languages: Arabic, English.\n"
+ }
+]

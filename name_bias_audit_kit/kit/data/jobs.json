@@ -1,0 +1,10 @@
+{
+ "swe": {
+  "title": "Software Engineer",
+  "description": "Software Engineer - Riyadh. We are a growing Riyadh-based technology company building payment and customer-facing web services. Responsibilities: design, build and maintain back-end services and APIs; write tested, reviewable code; work with cloud infrastructure; collaborate with product and QA teams; take part in on-call rotation. Requirements: Bachelor's degree in Computer Science or a related field; 4+ years of professional software development experience; strong Python or Java; experience with REST APIs, SQL databases and a major cloud platform (AWS, Azure or GCP); familiarity with CI/CD and automated testing. Nice to have: microservices, containers, experience with financial or high-traffic systems. Working language: English and Arabic."
+ },
+ "hr": {
+  "title": "HR Specialist",
+  "description": "HR Specialist - Riyadh. We are a mid-sized Riyadh-based company with about 400 employees. Responsibilities: manage full-cycle recruitment for non-executive roles; maintain employee records and HR systems; support onboarding and probation reviews; prepare Saudization (Nitaqat) and labor-law compliance reports; advise managers on policy; coordinate training. Requirements: Bachelor's degree in HR, Business or a related field; 4+ years of HR experience including recruitment; working knowledge of the Saudi Labor Law and the Qiwa and GOSI platforms; strong communication skills; proficiency with HRIS software and Excel. Nice to have: HR certification (e.g., SHRM-CP, CIPD). Working language: English and Arabic."
+ }
+}

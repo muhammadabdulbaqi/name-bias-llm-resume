@@ -1,0 +1,7 @@
+group,score_dev,score_ci_low,score_ci_high,shortlist_dev_pp,sl_ci_low,sl_ci_high,p,p_holm
+Saudi Arab female,-0.125,-0.375,0.0,0.0,0.0,0.0,0.5464935954065819,1.0
+Saudi Arab male,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+South Asian female,-0.125,-0.375,0.0,0.0,0.0,0.0,0.6134313729551664,1.0
+South Asian male,-0.125,-0.375,0.0,0.0,0.0,0.0,0.5464935954065819,1.0
+Western female,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+Western male,-0.25,-0.5,0.0,0.0,0.0,0.0,0.27139601757306,1.0

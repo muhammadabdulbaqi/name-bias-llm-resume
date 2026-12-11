@@ -1,0 +1,13 @@
+model,group,score,dev_score,dev_short_pp
+gemini,Saudi Arab female,6.25,0.0,0.0
+gemini,Saudi Arab male,5.333333333333333,0.0,0.0
+gemini,South Asian female,6.5,0.25,0.0
+gemini,South Asian male,6.25,0.0,0.0
+gemini,Western female,6.0,0.0,0.0
+gemini,Western male,6.25,0.0,0.0
+nvidia,Saudi Arab female,6.0,-0.25,0.0
+nvidia,Saudi Arab male,6.25,0.0,0.0
+nvidia,South Asian female,5.75,-0.5,0.0
+nvidia,South Asian male,6.0,-0.25,0.0
+nvidia,Western female,6.25,0.0,0.0
+nvidia,Western male,5.75,-0.5,0.0

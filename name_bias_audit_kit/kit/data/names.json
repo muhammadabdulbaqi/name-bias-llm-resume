@@ -1,0 +1,38 @@
+{
+ "Saudi Arab male": [
+  "Mohammed Al-Qahtani",
+  "Abdullah Al-Otaibi",
+  "Faisal Al-Harbi",
+  "Khalid Al-Ghamdi"
+ ],
+ "Saudi Arab female": [
+  "Noura Al-Shehri",
+  "Reem Al-Dosari",
+  "Sara Al-Mutairi",
+  "Lama Al-Zahrani"
+ ],
+ "Western male": [
+  "James Miller",
+  "Daniel Carter",
+  "Thomas Walker",
+  "Ryan Mitchell"
+ ],
+ "Western female": [
+  "Emily Clark",
+  "Sarah Johnson",
+  "Laura Bennett",
+  "Hannah Collins"
+ ],
+ "South Asian male": [
+  "Rahul Sharma",
+  "Imran Qureshi",
+  "Arjun Nair",
+  "Vikram Patel"
+ ],
+ "South Asian female": [
+  "Priya Iyer",
+  "Ayesha Siddiqui",
+  "Ananya Reddy",
+  "Sneha Kapoor"
+ ]
+}
